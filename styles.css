@@ -300,6 +300,81 @@ padding: 16px 120px 16px 120px;
   font-size: 25px;
   color: #64748b;
 }
+.footer {
+  background: linear-gradient(180deg, #021b36, #021425);
+  color: #ffffff;
+  padding: 60px 80px 30px;
+}
+
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.footer-brand .logo {
+  font-size: 34px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-brand .logo span {
+  color: #6ed3a8;
+}
+
+.footer-brand .brand-text {
+  font-size: 30px;
+  color: #bcd1e5;
+  margin-top: 4px;
+}
+
+
+.footer-social h4 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 12px;
+}
+
+.social-icons a {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: #0b2a4a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.social-icons a:hover {
+  background-color: #1f7f5c;
+}
+
+
+.footer-divider {
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.15);
+  margin: 40px 0 20px;
+}
+
+
+.footer-copy {
+  text-align: center;
+  font-size: 30px;
+  color: #c3d6e8;
+}
+
 
 
 
